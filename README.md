@@ -28,8 +28,8 @@ python3 draw.py      # local only — renders entry.png (1024x1024, <=1 MiB)
 python3 main.py      # copies entry.png to $MAKEFUN_OUTPUT_DIR (default: output/)
 ```
 
-Draft v3 render: `entry.png` 1024×1024, 858,170 bytes, sha256
-`b3bd5a5c5594981e1d604c45694996766d7ef6bd35795af3126070f5dc354484`,
+Draft v4 render: `entry.png` 1024×1024, 878,233 bytes, sha256
+`544a522bbca6c405714beccd82b44d9a9b99d791252e10ebe46f5be3681b96dc`,
 draw.py render time ~1.0 s, two consecutive runs byte-identical.
 Story count (46) and region count (13) are computed from the rendered
 story data, never hardcoded.
